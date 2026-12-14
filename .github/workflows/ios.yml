@@ -22,7 +22,7 @@ jobs:
           xcodebuild -project OneR.xcodeproj -scheme OneR -configuration Release -destination 'generic/platform=iOS' -derivedDataPath device CODE_SIGNING_ALLOWED=NO build
           mkdir Payload
           ditto device/Build/Products/Release-iphoneos/OneR.app Payload/OneR.app
-          lipo -verify_arch arm64 Payload/OneR.app/OneR
+          lipo Payload/OneR.app/OneR -verify_arch arm64
           zip -qr "$GITHUB_WORKSPACE/OneR-unsigned.ipa" Payload
           xcodebuild -project OneR.xcodeproj -scheme OneR -configuration Debug -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
           ditto -c -k --keepParent build/Build/Products/Debug-iphonesimulator/OneR.app "$GITHUB_WORKSPACE/OneR-Simulator.zip"
