@@ -1,0 +1,35 @@
+name: Build iOS
+on:
+  workflow_dispatch:
+  release:
+    types: [published]
+permissions:
+  contents: read
+jobs:
+  ios:
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - name: Fetch OneR sources
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name || 'v1.3.0' }}
+        run: |
+          gh release download "$TAG" -R "$GITHUB_REPOSITORY" -p OneR-13-source.zip
+          echo "093c5522e987b99be8a276c859acf6923e483bc69598092ca31f46fcac5c39c4  OneR-13-source.zip" | shasum -a 256 -c -
+          unzip -q OneR-13-source.zip
+      - name: Generate project and build
+        run: |
+          brew install xcodegen
+          cd work/v13/ios
+          xcodegen generate
+          xcodebuild -project OneR.xcodeproj -scheme OneR -configuration Debug -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
+          ditto -c -k --keepParent build/Build/Products/Debug-iphonesimulator/OneR.app "$GITHUB_WORKSPACE/OneR-Simulator.zip"
+          ditto -c -k --keepParent OneR.xcodeproj "$GITHUB_WORKSPACE/OneR-project.zip"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: OneR-iOS
+          path: |
+            OneR-Simulator.zip
+            OneR-project.zip
+          if-no-files-found: error
