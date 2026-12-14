@@ -18,6 +18,13 @@ jobs:
         run: |
           brew install xcodegen
           cd work/v13/ios
+          mkdir -p App/Assets.xcassets/AppIcon.appiconset
+          echo '{"info":{"author":"xcode","version":1}}' > App/Assets.xcassets/Contents.json
+          echo '{"images":[{"filename":"OneR.png","idiom":"universal","platform":"ios","size":"1024x1024"}],"info":{"author":"xcode","version":1}}' > App/Assets.xcassets/AppIcon.appiconset/Contents.json
+          sips -z 1024 1024 App/OneR.png --out App/Assets.xcassets/AppIcon.appiconset/OneR.png
+          echo '        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon' >> project.yml
+          echo '        MARKETING_VERSION: "1.4.0"' >> project.yml
+          echo '        CURRENT_PROJECT_VERSION: "14"' >> project.yml
           xcodegen generate
           xcodebuild -project OneR.xcodeproj -scheme OneR -configuration Release -destination 'generic/platform=iOS' -derivedDataPath device CODE_SIGNING_ALLOWED=NO build
           mkdir Payload
