@@ -1,0 +1,5 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="horizontal" android:gravity="center" android:background="#EFEBE9FF" android:padding="6dp">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="OneR  " android:textColor="#101458" android:textStyle="bold"/>
+<Button android:id="@+id/connect" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:text="Вкл" android:textColor="#FFFFFF" android:background="#101458"/>
+<Button android:id="@+id/disconnect" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:text="Выкл" android:textColor="#101458" android:background="#DBDCFF"/>
+</LinearLayout>
