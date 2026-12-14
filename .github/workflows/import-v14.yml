@@ -1,0 +1,22 @@
+name: Import verified 1.4 clients
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-v14.yml']
+permissions:
+  contents: write
+jobs:
+  clients:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify release digest and extract clients only
+        if: hashFiles('work/v14/Setup.html') == ''
+        run: |
+          curl -fsSL --retry 3 https://github.com/Sitymax230/OneR-VPN/releases/download/v1.4.0/OneR-clients-1.4.zip -o clients.zip
+          echo '1d1b31f3e97d9f5e6276697aee07cd75021efb59373ff94efa5bf5e264f576c5  clients.zip' | sha256sum -c -
+          unzip -q clients.zip 'work/v14/*'
+          sed -i 's|work/v13|work/v14|g; s|./v13/|./v14/|g; s|Версия 1.3|Версия 1.4|g; s|Проверка новых релизов автоматическая, установка ручная.|Обновления загружаются автоматически, установка требует подтверждения.|g' README.md
+          git add work/v14 README.md
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update Android and Windows clients to 1.4'
+          git push origin HEAD:main
