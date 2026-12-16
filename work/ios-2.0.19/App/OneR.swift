@@ -28,7 +28,8 @@ enum OneRTone: String, CaseIterable {
     }
     var accent: Color { self == .matrix ? .green : .purple }
 }
-struct Home: View {`n    var onServers: ([String]) -> Void = { _ in }
+struct Home: View {
+    var onServers: ([String]) -> Void = { _ in }
     private enum Section: String, CaseIterable {
         case profile, servers, home, settings
         var title: String {
