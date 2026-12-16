@@ -1,0 +1,24 @@
+name: Build iPhone IPA (unsigned)
+on:
+  workflow_dispatch:
+  push:
+    branches: ['build/ios-2.0.14-ipa']
+    paths: ['work/ios-2.0.14/**', '.github/workflows/build-device-ipa-2014.yml']
+permissions:
+  contents: read
+jobs:
+  ios:
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: brew install xcodegen
+      - run: bash ./work/ios-2.0.14/build-device-ipa.sh "$GITHUB_WORKSPACE/dist"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: OneR-iOS-2.0.14-unsigned
+          path: dist/OneR-iOS-2.0.14-unsigned.ipa*
+          if-no-files-found: error
+          retention-days: 7
