@@ -30,7 +30,7 @@ version="$("$pb" -c 'Print :CFBundleShortVersionString' "$plist")"
 [[ "$("$pb" -c 'Print :CFBundleSupportedPlatforms:0' "$plist")" == iPhoneOS ]]
 exe="$("$pb" -c 'Print :CFBundleExecutable' "$plist")"
 [[ "$exe" == OneR ]]
-xcrun lipo -verify_arch arm64 "$app/$exe"
+xcrun lipo "$app/$exe" -verify_arch arm64
 mkdir Payload
 ditto "$app" Payload/OneR.app
 tempipa="$scratch/OneR-iOS-$version-unsigned.ipa"
