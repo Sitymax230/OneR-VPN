@@ -14,6 +14,9 @@ trap 'rm -rf "$scratch"' EXIT
 cp -R "$root/App" "$scratch/App"
 cp "$root/project.yml" "$scratch/project.yml"
 cd "$scratch"
+mkdir -p App/Assets.xcassets/AppIcon.appiconset
+printf '%s\n' '{"images":[{"filename":"AppIcon.png","idiom":"universal","platform":"ios","size":"1024x1024"}],"info":{"author":"xcode","version":1}}' > App/Assets.xcassets/AppIcon.appiconset/Contents.json
+sips -z 1024 1024 App/Assets.xcassets/OneRBrand.imageset/OneRBrand.png --out App/Assets.xcassets/AppIcon.appiconset/AppIcon.png
 xcodegen generate
 xcodebuild -project OneR.xcodeproj -scheme OneR -configuration Release -sdk iphoneos \
   -destination 'generic/platform=iOS' -derivedDataPath "$scratch/derived" \
