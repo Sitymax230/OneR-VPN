@@ -1,44 +1,70 @@
-# OneR VPN
+<div align="center">
+  <img src="docs/showcase/oner-mark.png" width="92" height="92" alt="Логотип OneR VPN">
+  <h1>OneR VPN</h1>
+  <p><strong>Безопасный интернет на телефоне, телевизоре, часах и ПК.</strong></p>
+  <p><a href="https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.0">Стабильная 2.2.0</a> · <a href="https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.3-beta.3">Android Beta 3</a> · <a href="https://github.com/Sitymax230/OneR-VPN/releases">Все релизы</a></p>
+</div>
 
-[Все релизы](https://github.com/Sitymax230/OneR-VPN/releases) · [Android ARM64](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.0.14) · [Сборки Windows x64](https://github.com/Sitymax230/OneR-VPN/releases)
+## Скачать
 
-## Android: как выглядит приложение
+| Платформа | Стабильная версия | Бета |
+| --- | --- | --- |
+| **Android** · телефон и планшет | [APK 2.2.0](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.0/OneR-arm64.apk) | [APK 2.2.3 Beta 3](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.3-beta.3/OneR-arm64.apk) · Android 10+, ARM64 |
+| **Android TV** · приставка и телевизор | [TV APK 2.2.0](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.0/OneR-TV-2.2.0.apk) | [TV Beta 3 для Mi Box 4](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.1-beta.3) |
+| **Wear OS** · часы | [Wear APK 2.2.0](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.0/OneR-Wear-2.2.0.apk) | Не входит в мобильную Beta 3 |
+| **Windows x64** · ПК | [ZIP 2.2.0](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.0/OneR-Windows.zip) | [Windows 2.2.2 Beta 4](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.2-unstable.4) |
 
-Интерфейс OneR VPN **2.0.14**. На изображениях показаны демонстрационные данные. Нажмите на изображение, чтобы открыть его в полном размере.
+На Windows распакуйте весь архив, затем запустите `OneR.exe`. Для подключения понадобится действующая подписка OneR. APK телефона, телевизора и часов не взаимозаменяемы.
 
-<table>
-<tr>
-<td align="center"><a href="docs/android/01-vpn.jpg"><img src="docs/android/01-vpn.jpg" width="215" alt="Подключение"></a><br><b>Подключение</b></td>
-<td align="center"><a href="docs/android/02-servers.jpg"><img src="docs/android/02-servers.jpg" width="215" alt="Серверы"></a><br><b>Серверы</b></td>
-<td align="center"><a href="docs/android/03-routing.jpg"><img src="docs/android/03-routing.jpg" width="215" alt="Раздельное туннелирование"></a><br><b>Раздельное туннелирование</b></td>
-</tr>
-<tr>
-<td align="center"><a href="docs/android/04-statistics.jpg"><img src="docs/android/04-statistics.jpg" width="215" alt="Статистика"></a><br><b>Статистика</b></td>
-<td align="center"><a href="docs/android/05-security.jpg"><img src="docs/android/05-security.jpg" width="215" alt="Настройки защиты"></a><br><b>Настройки защиты</b></td>
-<td align="center"><a href="docs/android/06-themes.jpg"><img src="docs/android/06-themes.jpg" width="215" alt="Четыре темы"></a><br><b>Четыре темы</b></td>
-</tr>
-</table>
+## Интерфейс
 
-## Установка
+### Android · 2.2.3 Beta 3
 
-- **Android 10 и новее (ARM64):** скачайте `OneR-arm64.apk` из раздела **Assets** на странице [релиза 2.0.14](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.0.14) и подтвердите установку.
-- **Windows x64:** скачайте `OneR-Windows.zip` из релиза, где этот архив есть. Распакуйте всю папку перед запуском `OneR.exe`.
+В оформлении **«Новое»** главный экран показывает режим подключения, активный сервер и протокол. Для ручного выбора откройте «Серверы». **«Терминал»** включается отдельно: **Настройки → Тема и движение → Терминал**. Оформление по умолчанию не меняется.
 
-Для первого входа понадобится действующая подписка OneR. Установка обновления требует подтверждения.
+<p align="center">
+  <a href="docs/showcase/android-home.webp"><img src="docs/showcase/android-home.webp" width="174" alt="Android Beta 3: главный экран в новом оформлении"></a>
+  <a href="docs/showcase/android-new-servers.webp"><img src="docs/showcase/android-new-servers.webp" width="174" alt="Android Beta 3: список серверов в новом оформлении"></a>
+  <a href="docs/showcase/android-terminal.webp"><img src="docs/showcase/android-terminal.webp" width="174" alt="Android Beta 3: главный экран в оформлении Терминал"></a>
+  <a href="docs/showcase/android-appearance.webp"><img src="docs/showcase/android-appearance.webp" width="174" alt="Android Beta 3: выбор между новым, классическим и терминальным оформлением"></a>
+</p>
 
-## iOS 17+
+Снимки сделаны с интерфейса опубликованной Beta 3, с демонстрационными данными. Нажмите на изображение, чтобы увеличить.
 
-[Исходники iOS](work/v14/ios) · [Сборки GitHub Actions](https://github.com/Sitymax230/OneR-VPN/actions/workflows/ios.yml)
+### Windows · 2.2.2 Beta 4
 
-Приложение-компаньон показывает серверы, открывает кабинет и экспортирует журнал. VPN-туннель на iOS пока не реализован. Архив симулятора предназначен для Xcode на Mac. Для физического iPhone откройте проект в Xcode, выберите свою команду подписи и устройство.
+Панель навигации слева, подключение и быстрые настройки на одном экране. Снимок сделан с интерфейса Windows-беты с демонстрационным профилем.
 
-Для локальной сборки в каталоге work/v14/ios выполните `xcodegen generate` и откройте OneR.xcodeproj.
+<p align="center">
+  <a href="docs/showcase/windows-home.webp"><img src="docs/showcase/windows-home.webp" width="780" alt="OneR VPN для Windows: главный экран и быстрые настройки"></a>
+</p>
 
-## Исходники Android и Windows
+### Android TV и Wear OS
 
-[Опубликованные исходники версии 1.4](work/v14) используют sing-box, HEV и WebView2. Потребуются Windows, PowerShell, JDK 21, Android SDK 36 и .NET Framework. Проверьте пути в build.ps1. В каталоге work выполните команды по порядку.
+Для ТВ и часов доступны отдельные сборки в таблице выше. Ниже показаны **дизайн-концепты**, а не снимки установленных приложений. На часах возможность VPN зависит от модели и прошивки; мобильная Beta 3 не добавляет передачу туннеля с телефона на часы.
 
-    ./v14/fetch.ps1
-    ./v14/build.ps1
+| Android TV · концепт | Wear OS · концепт |
+| --- | --- |
+| [![Концепт OneR VPN для Android TV](docs/showcase/android-tv-concept.webp)](docs/showcase/android-tv-concept.webp) | [![Концепт OneR VPN для круглого экрана Wear OS](docs/showcase/wear-os-concept.webp)](docs/showcase/wear-os-concept.webp) |
 
-Храните ссылки подписок и ключи подписи отдельно от репозитория. Не прикладывайте их к сообщениям об ошибках.
+## Обратная связь
+
+При проблеме укажите платформу, модель устройства, версию ОС и приложения, шаги для повторения и текст ошибки. Не публикуйте ссылки подписок, пароли, коды входа или ключи. [Сообщить о проблеме](https://github.com/Sitymax230/OneR-VPN/issues/new/choose).
+
+<details>
+<summary>Исходники и iOS</summary>
+
+[Опубликованные исходники Android и Windows версии 1.4](work/v14) используют sing-box, HEV и WebView2. Потребуются Windows, PowerShell, JDK 21, Android SDK 36 и .NET Framework. Проверьте пути в `build.ps1`. Из каталога `work` выполните:
+
+```powershell
+./v14/fetch.ps1
+./v14/build.ps1
+```
+
+[Исходники iOS 17+](work/v14/ios) · [Сборки GitHub Actions](https://github.com/Sitymax230/OneR-VPN/actions/workflows/ios.yml)
+
+Опубликованный iOS-компаньон не поднимает VPN-туннель. Для локальной сборки выполните `xcodegen generate` в `work/v14/ios` и откройте `OneR.xcodeproj`. Для физического iPhone потребуется подпись Xcode.
+
+[Архив скриншотов Android 2.0.14](docs/android)
+
+</details>
