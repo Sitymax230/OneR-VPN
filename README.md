@@ -30,6 +30,22 @@
   <a href="docs/showcase/android-appearance.webp"><img src="docs/showcase/card-android-appearance.webp" width="195" alt="Android Beta 3: темы и оформление"></a>
 </p>
 
+### Темы и цвета · Android
+
+Все пять цветовых тем Beta 3: **Светлая · Тёмная · AMOLED · Матрица · Пикми**. Ниже один и тот же главный экран в каждом из трёх вариантов оформления. Нажмите на палитру, чтобы увеличить.
+
+#### Новое оформление
+
+[![Новое оформление: Светлая, Тёмная, AMOLED, Матрица и Пикми](docs/showcase/themes-prism.webp)](docs/showcase/themes-prism.webp)
+
+#### Классическое оформление
+
+[![Классическое оформление: Светлая, Тёмная, AMOLED, Матрица и Пикми](docs/showcase/themes-classic.webp)](docs/showcase/themes-classic.webp)
+
+#### Терминал
+
+[![Терминал: Светлая, Тёмная, AMOLED, Матрица и Пикми](docs/showcase/themes-terminal.webp)](docs/showcase/themes-terminal.webp)
+
 ### Windows · 2.2.2 Beta 4
 
 Навигация слева, подключение и быстрые настройки на одном экране.
