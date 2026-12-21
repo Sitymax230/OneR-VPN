@@ -11,7 +11,7 @@
 | **Android** · телефон и планшет | [APK 2.2.4](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.4/OneR-arm64.apk) | [APK 2.2.3 Beta 5](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.3-beta.5/OneR-arm64.apk) · Android 10+, ARM64 |
 | **Android TV** · приставка и телевизор | [TV APK 2.2.0](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.0/OneR-TV-2.2.0.apk) | [TV Beta 3 для Mi Box 4](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.1-beta.3) |
 | **Wear OS** · часы | [Wear APK 2.2.0](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.0/OneR-Wear-2.2.0.apk) | Отдельной новой беты нет |
-| **Windows x64** · ПК | [ZIP 2.2.0](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.0/OneR-Windows.zip) | [Windows 2.2.2 Beta 4](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.2-unstable.4) |
+| **Windows x64** · ПК | [ZIP 2.2.3](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.3/OneR-Windows.zip) · [EXE 2.2.3](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.3/OneR-Windows.exe) | [Windows 2.2.2 Beta 4](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.2-unstable.4) |
 
 На Windows распакуйте весь архив, затем запустите `OneR.exe`. Для подключения понадобится действующая подписка OneR. APK телефона, телевизора и часов не взаимозаменяемы.
 
@@ -50,9 +50,9 @@
 
 [![Терминал: Светлая, Тёмная, AMOLED, Матрица и Пикми](docs/showcase/themes-terminal.webp)](docs/showcase/themes-terminal.webp)
 
-### Windows · 2.2.2 Beta 4
+### Windows · версия 2.2.3
 
-Навигация слева, подключение и быстрые настройки на одном экране.
+Вход по QR: поставьте ПК и телефон в одну локальную сеть, откройте сканер OneR в «Настройки → Устройства» и сверьте шесть цифр. Можно обновлять подписку без отключения VPN. На снимке ниже показан интерфейс Windows 2.2.2 Beta 4.
 
 <p align="center">
   <a href="docs/showcase/windows-home.webp"><img src="docs/showcase/card-windows-home.webp" width="780" alt="Windows Beta 4: подключение и быстрые настройки"></a>
