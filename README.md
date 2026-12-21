@@ -1,7 +1,6 @@
 <div align="center">
-  <img src="docs/showcase/oner-mark.png" width="92" height="92" alt="Логотип OneR VPN">
   <h1>OneR VPN</h1>
-  <p><strong>Безопасный интернет на телефоне, телевизоре, часах и ПК.</strong></p>
+  <a href="#интерфейс"><img src="docs/showcase/card-cover.webp" width="100%" alt="OneR VPN на Android, Windows, Android TV и Wear OS: снимки и дизайн-концепты"></a>
   <p><a href="https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.0">Стабильная 2.2.0</a> · <a href="https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.3-beta.3">Android Beta 3</a> · <a href="https://github.com/Sitymax230/OneR-VPN/releases">Все релизы</a></p>
 </div>
 
@@ -18,34 +17,35 @@
 
 ## Интерфейс
 
+Нажмите на карточку, чтобы открыть исходное изображение. На снимках Android и Windows используются демонстрационные данные.
+
 ### Android · 2.2.3 Beta 3
 
-В оформлении **«Новое»** главный экран показывает режим подключения, активный сервер и протокол. Для ручного выбора откройте «Серверы». **«Терминал»** включается отдельно: **Настройки → Тема и движение → Терминал**. Оформление по умолчанию не меняется.
+Новое оформление включено по умолчанию. На главной видны активный сервер и протокол, в том числе в режиме «Авто». **«Терминал»** включается отдельно: **Настройки → Тема и движение → Терминал**.
 
 <p align="center">
-  <a href="docs/showcase/android-home.webp"><img src="docs/showcase/android-home.webp" width="174" alt="Android Beta 3: главный экран в новом оформлении"></a>
-  <a href="docs/showcase/android-new-servers.webp"><img src="docs/showcase/android-new-servers.webp" width="174" alt="Android Beta 3: список серверов в новом оформлении"></a>
-  <a href="docs/showcase/android-terminal.webp"><img src="docs/showcase/android-terminal.webp" width="174" alt="Android Beta 3: главный экран в оформлении Терминал"></a>
-  <a href="docs/showcase/android-appearance.webp"><img src="docs/showcase/android-appearance.webp" width="174" alt="Android Beta 3: выбор между новым, классическим и терминальным оформлением"></a>
+  <a href="docs/showcase/android-home.webp"><img src="docs/showcase/card-android-home.webp" width="195" alt="Android Beta 3: главный экран"></a>
+  <a href="docs/showcase/android-new-servers.webp"><img src="docs/showcase/card-android-new-servers.webp" width="195" alt="Android Beta 3: выбор сервера"></a>
+  <a href="docs/showcase/android-terminal.webp"><img src="docs/showcase/card-android-terminal.webp" width="195" alt="Android Beta 3: оформление Терминал"></a>
+  <a href="docs/showcase/android-appearance.webp"><img src="docs/showcase/card-android-appearance.webp" width="195" alt="Android Beta 3: темы и оформление"></a>
 </p>
-
-Снимки сделаны с интерфейса опубликованной Beta 3, с демонстрационными данными. Нажмите на изображение, чтобы увеличить.
 
 ### Windows · 2.2.2 Beta 4
 
-Панель навигации слева, подключение и быстрые настройки на одном экране. Снимок сделан с интерфейса Windows-беты с демонстрационным профилем.
+Навигация слева, подключение и быстрые настройки на одном экране.
 
 <p align="center">
-  <a href="docs/showcase/windows-home.webp"><img src="docs/showcase/windows-home.webp" width="780" alt="OneR VPN для Windows: главный экран и быстрые настройки"></a>
+  <a href="docs/showcase/windows-home.webp"><img src="docs/showcase/card-windows-home.webp" width="780" alt="Windows Beta 4: подключение и быстрые настройки"></a>
 </p>
 
 ### Android TV и Wear OS
 
-Для ТВ и часов доступны отдельные сборки в таблице выше. Ниже показаны **дизайн-концепты**, а не снимки установленных приложений. На часах возможность VPN зависит от модели и прошивки; мобильная Beta 3 не добавляет передачу туннеля с телефона на часы.
+Здесь показаны **дизайн-концепты**, а не снимки текущих сборок. Возможность VPN на часах зависит от модели и прошивки; мобильная Beta 3 не добавляет передачу туннеля с телефона на часы.
 
-| Android TV · концепт | Wear OS · концепт |
-| --- | --- |
-| [![Концепт OneR VPN для Android TV](docs/showcase/android-tv-concept.webp)](docs/showcase/android-tv-concept.webp) | [![Концепт OneR VPN для круглого экрана Wear OS](docs/showcase/wear-os-concept.webp)](docs/showcase/wear-os-concept.webp) |
+<p align="center">
+  <a href="docs/showcase/android-tv-concept.webp"><img src="docs/showcase/card-android-tv-concept.webp" width="390" alt="Android TV: дизайн-концепт интерфейса"></a>
+  <a href="docs/showcase/wear-os-concept.webp"><img src="docs/showcase/card-wear-os-concept.webp" width="390" alt="Wear OS: дизайн-концепт интерфейса"></a>
+</p>
 
 ## Обратная связь
 
