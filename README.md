@@ -1,16 +1,16 @@
 <div align="center">
   <h1>OneR VPN</h1>
   <a href="#интерфейс"><img src="docs/showcase/card-cover.webp" width="100%" alt="OneR VPN на Android, Windows, Android TV и Wear OS: снимки и дизайн-концепты"></a>
-  <p><a href="https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.0">Стабильная 2.2.0</a> · <a href="https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.3-beta.3">Android Beta 3</a> · <a href="https://github.com/Sitymax230/OneR-VPN/releases">Все релизы</a></p>
+  <p><a href="https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.3">Android 2.2.3</a> · <a href="https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.3-beta.5">Android Beta 5</a> · <a href="https://github.com/Sitymax230/OneR-VPN/releases">Все релизы</a></p>
 </div>
 
 ## Скачать
 
 | Платформа | Стабильная версия | Бета |
 | --- | --- | --- |
-| **Android** · телефон и планшет | [APK 2.2.0](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.0/OneR-arm64.apk) | [APK 2.2.3 Beta 3](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.3-beta.3/OneR-arm64.apk) · Android 10+, ARM64 |
+| **Android** · телефон и планшет | [APK 2.2.3](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.3/OneR-arm64.apk) | [APK 2.2.3 Beta 5](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.3-beta.5/OneR-arm64.apk) · Android 10+, ARM64 |
 | **Android TV** · приставка и телевизор | [TV APK 2.2.0](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.0/OneR-TV-2.2.0.apk) | [TV Beta 3 для Mi Box 4](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.1-beta.3) |
-| **Wear OS** · часы | [Wear APK 2.2.0](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.0/OneR-Wear-2.2.0.apk) | Не входит в мобильную Beta 3 |
+| **Wear OS** · часы | [Wear APK 2.2.0](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.0/OneR-Wear-2.2.0.apk) | Отдельной новой беты нет |
 | **Windows x64** · ПК | [ZIP 2.2.0](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.0/OneR-Windows.zip) | [Windows 2.2.2 Beta 4](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.2-unstable.4) |
 
 На Windows распакуйте весь архив, затем запустите `OneR.exe`. Для подключения понадобится действующая подписка OneR. APK телефона, телевизора и часов не взаимозаменяемы.
@@ -19,9 +19,11 @@
 
 Нажмите на карточку, чтобы открыть исходное изображение. На снимках Android и Windows используются демонстрационные данные.
 
-### Android · 2.2.3 Beta 3
+### Android · версия 2.2.3
 
-Новое оформление включено по умолчанию. На главной видны активный сервер и протокол, в том числе в режиме «Авто». **«Терминал»** включается отдельно: **Настройки → Тема и движение → Терминал**.
+В Android 2.2.3 в карточках серверов появились панорамы нескольких городов Германии, Канады, Нидерландов, Польши и Финляндии. Если подписка не указывает город, панорама иллюстрирует страну и не означает, что сервер находится в этом городе. Финские серверы появятся в списке только при наличии в подписке. VPN пытается восстановить активное подключение после выгрузки сервиса Android, но не запускается снова после ручного отключения.
+
+Скриншоты ниже сняты на Beta 3. Новое оформление включено по умолчанию. На главной видны активный сервер и протокол, в том числе в режиме «Авто». **«Терминал»** включается отдельно: **Настройки → Тема и движение → Терминал**.
 
 <p align="center">
   <a href="docs/showcase/android-home.webp"><img src="docs/showcase/card-android-home.webp" width="195" alt="Android Beta 3: главный экран"></a>
@@ -56,7 +58,7 @@
 
 ### Android TV и Wear OS
 
-Здесь показаны **дизайн-концепты**, а не снимки текущих сборок. Возможность VPN на часах зависит от модели и прошивки; мобильная Beta 3 не добавляет передачу туннеля с телефона на часы.
+Здесь показаны **дизайн-концепты**, а не снимки текущих сборок. Возможность VPN на часах зависит от модели и прошивки; мобильная версия 2.2.3 не добавляет передачу туннеля с телефона на часы.
 
 <p align="center">
   <a href="docs/showcase/android-tv-concept.webp"><img src="docs/showcase/card-android-tv-concept.webp" width="390" alt="Android TV: дизайн-концепт интерфейса"></a>
