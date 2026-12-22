@@ -1,20 +1,29 @@
 <div align="center">
   <h1>OneR VPN</h1>
   <a href="#интерфейс"><img src="docs/showcase/card-cover.webp" width="100%" alt="OneR VPN на Android, Windows, Android TV и Wear OS: снимки и дизайн-концепты"></a>
-  <p><a href="https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.5">Android 2.2.5</a> · <a href="https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.3-beta.5">Android Beta 5</a> · <a href="https://github.com/Sitymax230/OneR-VPN/releases">Все релизы</a></p>
+  <p>Клиент OneR VPN для телефона, ПК, телевизора и часов.</p>
+  <p><a href="#скачать">Скачать</a> · <a href="#быстрый-старт">Быстрый старт</a> · <a href="#интерфейс">Интерфейс</a> · <a href="https://github.com/Sitymax230/OneR-VPN/releases">Все релизы</a></p>
 </div>
 
 ## Скачать
 
-| Платформа | Стабильная версия | Бета |
+| Платформа | Стабильная сборка | Тестовая сборка / статус |
 | --- | --- | --- |
-| **Android** · телефон и планшет | [APK 2.2.5](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.5/OneR-arm64.apk) | [APK 2.2.3 Beta 5](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.3-beta.5/OneR-arm64.apk) · Android 10+, ARM64 |
+| **Android** · телефон и планшет (Android 10+, ARM64) | [APK 2.2.5](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.5/OneR-arm64.apk) | [APK 2.2.3 Beta 5](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.3-beta.5/OneR-arm64.apk) |
 | **Android TV** · приставка и телевизор | [TV APK 2.2.0](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.0/OneR-TV-2.2.0.apk) | [TV Beta 3 для Mi Box 4](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.1-beta.3) |
-| **Droid TV Launcher** · домашний экран Android TV со встроенным OneR VPN | Отдельный APK готовится к публикации | — |
+| **Droid TV Launcher** · домашний экран Android TV со встроенным OneR VPN | — | Сборка со встроенным VPN пока не опубликована |
 | **Wear OS** · часы | [Wear APK 2.2.0](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.0/OneR-Wear-2.2.0.apk) | Отдельной новой беты нет |
 | **Windows x64** · ПК | [ZIP 2.2.3](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.3/OneR-Windows.zip) · [EXE 2.2.3](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.3/OneR-Windows.exe) | [Windows 2.2.2 Beta 4](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.2-unstable.4) |
 
-На Windows распакуйте весь архив, затем запустите `OneR.exe`. Для подключения понадобится действующая подписка OneR. APK телефона, телевизора и часов не взаимозаменяемы.
+Для повседневного использования выбирайте стабильную сборку. APK для телефона, телевизора и часов не взаимозаменяемы. Контрольные суммы SHA-256 опубликованы в описаниях [Android 2.2.5](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.5) и [Windows 2.2.3](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.3).
+
+## Быстрый старт
+
+1. Скачайте сборку для своего устройства. На Windows запустите EXE-установщик или распакуйте **весь** ZIP и откройте `OneR.exe`. Для запуска нужен Microsoft Edge WebView2 Runtime; EXE не подписан Authenticode.
+2. Войдите в OneR с действующей подпиской. На Windows можно использовать ссылку подписки, код Telegram или QR-код. Подписка и помощь со входом: [бот OneR VPN](https://t.me/OneRVPN_bot).
+3. Подключитесь кнопкой на главном экране. В режиме «Авто» приложение выбирает сервер; при желании его можно выбрать вручную.
+
+**Вход на ПК по QR:** подключите ПК и телефон Android к одной локальной сети. На ПК нажмите «Войти по QR-коду», на телефоне откройте «Настройки → Устройства» и запустите сканер OneR. Сверьте шесть цифр на обоих устройствах и подтвердите вход.
 
 ## Интерфейс
 
@@ -53,7 +62,7 @@
 
 ### Windows · версия 2.2.3
 
-Вход по QR: поставьте ПК и телефон в одну локальную сеть, откройте сканер OneR в «Настройки → Устройства» и сверьте шесть цифр. Можно обновлять подписку без отключения VPN. На снимке ниже показан интерфейс Windows 2.2.2 Beta 4.
+В стабильной сборке можно обновлять подписку без отключения VPN. В режиме «Авто» приложение показывает фактический сервер и протокол, если их сообщает туннель. На снимке ниже показан интерфейс Windows 2.2.2 Beta 4.
 
 <p align="center">
   <a href="docs/showcase/windows-home.webp"><img src="docs/showcase/card-windows-home.webp" width="780" alt="Windows Beta 4: подключение и быстрые настройки"></a>
@@ -61,7 +70,7 @@
 
 ### Android TV и Wear OS
 
-Здесь показаны **дизайн-концепты**, а не снимки текущих сборок. Возможность VPN на часах зависит от модели и прошивки; мобильная версия 2.2.3 не добавляет передачу туннеля с телефона на часы.
+Здесь показаны **дизайн-концепты**, а не снимки текущих сборок. OneR VPN для Android TV — отдельное приложение, доступное к скачиванию. Droid TV Launcher заменяет домашний экран и будет отдельной сборкой. Возможность VPN на часах зависит от модели и прошивки; мобильное приложение не передаёт свой VPN-туннель на часы.
 
 <p align="center">
   <a href="docs/showcase/android-tv-concept.webp"><img src="docs/showcase/card-android-tv-concept.webp" width="390" alt="Android TV: дизайн-концепт интерфейса"></a>
@@ -70,7 +79,9 @@
 
 ## Обратная связь
 
-При проблеме укажите платформу, модель устройства, версию ОС и приложения, шаги для повторения и текст ошибки. Не публикуйте ссылки подписок, пароли, коды входа или ключи. [Сообщить о проблеме](https://github.com/Sitymax230/OneR-VPN/issues/new/choose).
+[Новости проекта](https://t.me/oner_news) · [Бот OneR VPN](https://t.me/OneRVPN_bot) · [Сообщить об ошибке](https://github.com/Sitymax230/OneR-VPN/issues/new/choose)
+
+В отчёте об ошибке укажите устройство, версии ОС и OneR, шаги для повторения и текст ошибки. Не публикуйте ссылки подписок, пароли, коды входа или ключи.
 
 <details>
 <summary>Исходники и iOS</summary>
