@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | **Android** · телефон и планшет | [APK 2.2.5](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.5/OneR-arm64.apk) | [APK 2.2.3 Beta 5](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.3-beta.5/OneR-arm64.apk) · Android 10+, ARM64 |
 | **Android TV** · приставка и телевизор | [TV APK 2.2.0](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.0/OneR-TV-2.2.0.apk) | [TV Beta 3 для Mi Box 4](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.1-beta.3) |
+| **Droid TV Launcher** · домашний экран Android TV со встроенным OneR VPN | Отдельный APK готовится к публикации | — |
 | **Wear OS** · часы | [Wear APK 2.2.0](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.0/OneR-Wear-2.2.0.apk) | Отдельной новой беты нет |
 | **Windows x64** · ПК | [ZIP 2.2.3](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.3/OneR-Windows.zip) · [EXE 2.2.3](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.3/OneR-Windows.exe) | [Windows 2.2.2 Beta 4](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.2-unstable.4) |
 
