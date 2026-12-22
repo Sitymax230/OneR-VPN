@@ -1,0 +1,200 @@
+name: Reviewed OneR Android FCM sender
+'on':
+  workflow_call:
+
+permissions: {}
+
+jobs:
+  send:
+    if: ${{ github.repository == 'Sitymax230/OneR-VPN' && github.event_name == 'release' && github.event.action == 'published' && github.run_attempt == 1 }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    environment: oner-android-fcm
+    concurrency:
+      group: oner-android-fcm-release-${{ github.event.release.id }}
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      FCM_MODE: ${{ vars.ONER_ANDROID_FCM_MODE }}
+      FCM_CANARY_APPROVED: ${{ vars.ONER_ANDROID_FCM_CANARY_APPROVED }}
+      FCM_PROJECT_ID: ${{ vars.ONER_ANDROID_FCM_PROJECT_ID }}
+    steps:
+      - name: Validate published OneR Android release
+        id: gate
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          cat > "$RUNNER_TEMP/oner-fcm-sender.py" <<'PY'
+          """Reviewed OneR Android release hint sender; deliberately no signup, campaign or install flow."""
+          import datetime as dt
+          import json
+          import os
+          import re
+          import sys
+          import urllib.error
+          import urllib.request
+          
+          REPO = "Sitymax230/OneR-VPN"
+          REPO_ID = 1496315171
+          OWNER_ID = 42563867
+          ASSET = "OneR-arm64.apk"
+          AGE = 21600
+          MAX_APK = 134217728
+          PART = r"(?:0|[1-9][0-9]{0,5})"
+          STABLE = re.compile(r"v" + PART + r"(?:\." + PART + r"){2}")
+          BETA = re.compile(STABLE.pattern + r"-(?:beta|unstable)\.[1-9][0-9]{0,5}")
+          HEX = re.compile(r"sha256:[0-9a-f]{64}")
+          PROJECT = re.compile(r"[a-z][a-z0-9-]{4,29}")
+          
+          
+          class NotEligible(Exception):
+              pass
+          
+          
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, *args, **kwargs):
+                  return None
+          
+          
+          def require(condition, reason):
+              if not condition:
+                  raise NotEligible(reason)
+          
+          
+          def get_mode(env):
+              mode = env.get("FCM_MODE") or "dry-run"
+              require(mode in {"dry-run", "validate", "live"}, "invalid mode")
+              require(mode != "live" or env.get("FCM_CANARY_APPROVED") == "true", "live delivery not approved")
+              return mode
+          
+          
+          def make_payload(event, env, now):
+              require(env.get("GITHUB_REPOSITORY") == REPO and env.get("GITHUB_REPOSITORY_ID") == str(REPO_ID),
+                      "repository context")
+              require(env.get("GITHUB_EVENT_NAME") == "release" and env.get("GITHUB_RUN_ATTEMPT") == "1",
+                      "expected original release event")
+              require(isinstance(event, dict) and event.get("action") == "published", "expected publication")
+              repo = event.get("repository")
+              require(isinstance(repo, dict) and repo.get("full_name") == REPO and repo.get("id") == REPO_ID
+                      and isinstance(repo.get("owner"), dict) and repo["owner"].get("id") == OWNER_ID,
+                      "repository identity")
+              release = event.get("release")
+              require(isinstance(release, dict) and release.get("draft") is False
+                      and type(release.get("prerelease")) is bool and type(release.get("id")) is int
+                      and release["id"] > 0, "release state")
+              tag = release.get("tag_name")
+              beta = release["prerelease"]
+              require(isinstance(tag, str) and (BETA if beta else STABLE).fullmatch(tag), "release tag/channel")
+              require(env.get("GITHUB_REF") == "refs/tags/" + tag, "release tag ref")
+              try:
+                  # GitHub release dates are ISO UTC; reject timezone-free or ambiguous dates.
+                  published = dt.datetime.fromisoformat(release["published_at"].replace("Z", "+00:00")).timestamp()
+                  require(release["published_at"].endswith("Z"), "non-UTC release timestamp")
+              except (AttributeError, KeyError, TypeError, ValueError, OverflowError):
+                  raise NotEligible("invalid publication timestamp") from None
+              age = now - published
+              require(-120 <= age < AGE, "publication timestamp outside delivery window")
+              ttl = min(AGE, int(AGE - max(0, age)))
+              require(ttl > 0, "delivery window expired")
+              assets = release.get("assets")
+              require(isinstance(assets, list), "missing asset list")
+              matches = [a for a in assets if isinstance(a, dict) and a.get("name") == ASSET]
+              require(len(matches) == 1, "expected exactly one phone Android APK")
+              a = matches[0]
+              canonical = "https://github.com/" + REPO + "/releases/download/" + tag + "/" + ASSET
+              require(a.get("state") == "uploaded" and type(a.get("size")) is int and 0 < a["size"] <= MAX_APK
+                      and isinstance(a.get("digest"), str) and HEX.fullmatch(a["digest"])
+                      and a.get("browser_download_url") == canonical, "Android asset not upload-verified")
+              channel = "beta" if beta else "stable"
+              return {
+                  "validate_only": get_mode(env) != "live",
+                  "message": {
+                      "topic": "oner_android_releases_" + channel,
+                      "data": {"schema": "1", "event": "release", "channel": channel, "tag": tag},
+                      "android": {"priority": "NORMAL", "ttl": f"{ttl}s", "collapse_key": "oner-release-" + channel},
+                  },
+              }
+          
+          
+          def post_once(payload, env, opener=None):
+              """No automatic retries and no redirects: timeout outcomes can be ambiguous."""
+              mode = get_mode(env)
+              if mode == "dry-run":
+                  return "Local dry run only; no auth or network"
+              project = env.get("FCM_PROJECT_ID", "")
+              token = env.get("FCM_OAUTH", "")
+              require(PROJECT.fullmatch(project), "missing or invalid Firebase project")
+              require(15 <= len(token) <= 8192 and re.fullmatch(r"[a-zA-Z0-9._~+/-]+=*", token),
+                      "missing or invalid short-lived access token")
+              require(payload.get("validate_only") is (mode != "live"), "mode changed; no request")
+              data = json.dumps(payload, separators=(",", ":"), ensure_ascii=True).encode("ascii")
+              request = urllib.request.Request(
+                  "https://fcm.googleapis.com/v1/projects/" + project + "/messages:send",
+                  method="POST", data=data,
+                  headers={"Authorization": "Bearer " + token, "Content-Type": "application/json"},
+              )
+              opener = opener or urllib.request.build_opener(urllib.request.ProxyHandler({}), NoRedirect())
+              try:
+                  with opener.open(request, timeout=15) as result:
+                      if result.status != 200:
+                          raise RuntimeError("Unexpected status; no automatic retry")
+                  return "FCM accepted validate_only; nothing sent" if mode == "validate" else "FCM accepted one request"
+              except urllib.error.HTTPError as error:
+                  raise RuntimeError(f"FCM returned HTTP {error.code}; no automatic retry") from None
+              except (urllib.error.URLError, TimeoutError, OSError):
+                  raise RuntimeError("FCM result uncertain; no automatic retry") from None
+          
+          
+          def main():
+              stage = sys.argv[1]
+              require(stage in {"gate", "execute"}, "unknown stage")
+              env = os.environ
+              with open(env["GITHUB_EVENT_PATH"], encoding="utf-8") as f:
+                  event = json.load(f)
+              payload = make_payload(event, env, dt.datetime.now(dt.timezone.utc).timestamp())
+              if stage == "gate":
+                  mode = get_mode(env)
+                  if mode != "dry-run":
+                      require(PROJECT.fullmatch(env.get("FCM_PROJECT_ID", "")), "missing or invalid Firebase project")
+                  with open(env["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+                      f.write("send_allowed=" + ("false" if mode == "dry-run" else "true") + "\n")
+                  msg = payload["message"]
+                  print("Verified", msg["data"]["tag"], msg["topic"], "mode=" + mode)
+              else:
+                  print(post_once(payload, env))
+          
+          
+          if __name__ == "__main__":
+              try:
+                  main()
+              except (NotEligible, RuntimeError) as error:
+                  sys.exit(str(error))
+              except (ValueError, KeyError, OSError, IndexError):
+                  sys.exit("Invalid or missing GitHub workflow input")
+          PY
+          python3 "$RUNNER_TEMP/oner-fcm-sender.py" gate
+      - name: Request time-limited Firebase OAuth through WIF
+        if: ${{ steps.gate.outputs.send_allowed == 'true' }}
+        id: auth
+        uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77 # v3.1.0
+        with:
+          workload_identity_provider: ${{ vars.ONER_ANDROID_FCM_WIF_PROVIDER }}
+          service_account: ${{ vars.ONER_ANDROID_FCM_SERVICE_ACCOUNT }}
+          project_id: ${{ vars.ONER_ANDROID_FCM_PROJECT_ID }}
+          create_credentials_file: false
+          export_environment_variables: false
+          token_format: access_token
+          access_token_lifetime: 600s
+          access_token_scopes: https://www.googleapis.com/auth/firebase.messaging
+      - name: Validate or send once
+        if: ${{ steps.gate.outputs.send_allowed == 'true' }}
+        shell: bash
+        env:
+          FCM_OAUTH: ${{ steps.auth.outputs.access_token }}
+        run: |
+          set -euo pipefail
+          python3 "$RUNNER_TEMP/oner-fcm-sender.py" execute
+
