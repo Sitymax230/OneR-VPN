@@ -10,7 +10,8 @@
 | Платформа | Стабильная сборка | Тестовая сборка / статус |
 | --- | --- | --- |
 | **Android** · телефон и планшет (Android 10+, ARM64) | [APK 2.2.8](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.8/OneR-arm64.apk) | [APK 2.2.8 Beta 1](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.8-beta.1/OneR-arm64.apk) |
-| **Android TV** · отдельное приложение OneR VPN | [TV APK 2.2.0](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.0/OneR-TV-2.2.0.apk) | [OneR VPN TV 2.2.1 Beta 4](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.1-beta.4) |
+| **Android TV · OneR TV Next** · отдельная новая установка | [APK 2.3.0](https://github.com/Sitymax230/OneR-VPN/releases/download/tv-v2.3.0/OneR-TV-Next-2.3.0.apk) | [О выпуске и переходе](https://github.com/Sitymax230/OneR-VPN/releases/tag/tv-v2.3.0) |
+| **Android TV** · прежний OneR VPN | [TV APK 2.2.0](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.0/OneR-TV-2.2.0.apk) | [OneR VPN TV 2.2.1 Beta 4](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.1-beta.4) |
 | **Droid TV Launcher** · домашний экран Android TV со встроенным OneR VPN | — | Сборка со встроенным VPN пока не опубликована |
 | **Wear OS** · часы | [Wear APK 2.2.0](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.0/OneR-Wear-2.2.0.apk) | Отдельной новой беты нет |
 | **Windows x64** · ПК | [ZIP 2.2.7](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.7/OneR-Windows.zip) · [EXE 2.2.7](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.7/OneR-Windows.exe) | [Windows 2.2.8 Beta 1](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.8-beta.1) |
