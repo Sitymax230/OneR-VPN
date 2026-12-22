@@ -1,14 +1,14 @@
 <div align="center">
   <h1>OneR VPN</h1>
   <a href="#интерфейс"><img src="docs/showcase/card-cover.webp" width="100%" alt="OneR VPN на Android, Windows, Android TV и Wear OS: снимки и дизайн-концепты"></a>
-  <p><a href="https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.4">Android 2.2.4</a> · <a href="https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.3-beta.5">Android Beta 5</a> · <a href="https://github.com/Sitymax230/OneR-VPN/releases">Все релизы</a></p>
+  <p><a href="https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.5">Android 2.2.5</a> · <a href="https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.3-beta.5">Android Beta 5</a> · <a href="https://github.com/Sitymax230/OneR-VPN/releases">Все релизы</a></p>
 </div>
 
 ## Скачать
 
 | Платформа | Стабильная версия | Бета |
 | --- | --- | --- |
-| **Android** · телефон и планшет | [APK 2.2.4](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.4/OneR-arm64.apk) | [APK 2.2.3 Beta 5](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.3-beta.5/OneR-arm64.apk) · Android 10+, ARM64 |
+| **Android** · телефон и планшет | [APK 2.2.5](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.5/OneR-arm64.apk) | [APK 2.2.3 Beta 5](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.3-beta.5/OneR-arm64.apk) · Android 10+, ARM64 |
 | **Android TV** · приставка и телевизор | [TV APK 2.2.0](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.0/OneR-TV-2.2.0.apk) | [TV Beta 3 для Mi Box 4](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.1-beta.3) |
 | **Wear OS** · часы | [Wear APK 2.2.0](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.0/OneR-Wear-2.2.0.apk) | Отдельной новой беты нет |
 | **Windows x64** · ПК | [ZIP 2.2.3](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.3/OneR-Windows.zip) · [EXE 2.2.3](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.3/OneR-Windows.exe) | [Windows 2.2.2 Beta 4](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.2-unstable.4) |
@@ -19,9 +19,9 @@
 
 Нажмите на карточку, чтобы открыть исходное изображение. На снимках Android и Windows используются демонстрационные данные.
 
-### Android · версия 2.2.4
+### Android · версия 2.2.5
 
-В новом оформлении 2.2.4 виджет на главном экране управляет VPN и показывает фактический сервер и протокол даже в режиме «Авто», если их сообщает туннель.
+В версии 2.2.5 главный экран возвращён к оформлению 2.2.3 Beta 4. Отдельный виджет OneR VPN 4×2 для рабочего стола позволяет подключать и отключать VPN, выбирать «Авто» и сервер; при активном туннеле показывает фактический сервер и протокол, если их сообщает сервис. Добавление: удерживайте рабочий стол Android → Виджеты → OneR VPN. Проверка на физическом телефоне ещё предстоит.
 
 В Android 2.2.3 в карточках серверов появились панорамы нескольких городов Германии, Канады, Нидерландов, Польши и Финляндии. Если подписка не указывает город, панорама иллюстрирует страну и не означает, что сервер находится в этом городе. Финские серверы появятся в списке только при наличии в подписке. VPN пытается восстановить активное подключение после выгрузки сервиса Android, но не запускается снова после ручного отключения.
 
@@ -88,3 +88,4 @@
 [Архив скриншотов Android 2.0.14](docs/android)
 
 </details>
+
