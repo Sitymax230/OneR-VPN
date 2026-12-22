@@ -9,13 +9,17 @@
 
 | Платформа | Стабильная сборка | Тестовая сборка / статус |
 | --- | --- | --- |
-| **Android** · телефон и планшет (Android 10+, ARM64) | [APK 2.2.5](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.5/OneR-arm64.apk) | [APK 2.2.3 Beta 5](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.3-beta.5/OneR-arm64.apk) |
-| **Android TV** · приставка и телевизор | [TV APK 2.2.0](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.0/OneR-TV-2.2.0.apk) | [TV Beta 3 для Mi Box 4](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.1-beta.3) |
+| **Android** · телефон и планшет (Android 10+, ARM64) | [APK 2.2.8](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.8/OneR-arm64.apk) | [APK 2.2.8 Beta 1](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.8-beta.1/OneR-arm64.apk) |
+| **Android TV** · отдельное приложение OneR VPN | [TV APK 2.2.0](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.0/OneR-TV-2.2.0.apk) | [OneR VPN TV 2.2.1 Beta 4](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.1-beta.4) |
 | **Droid TV Launcher** · домашний экран Android TV со встроенным OneR VPN | — | Сборка со встроенным VPN пока не опубликована |
 | **Wear OS** · часы | [Wear APK 2.2.0](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.0/OneR-Wear-2.2.0.apk) | Отдельной новой беты нет |
-| **Windows x64** · ПК | [ZIP 2.2.3](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.3/OneR-Windows.zip) · [EXE 2.2.3](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.3/OneR-Windows.exe) | [Windows 2.2.2 Beta 4](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.2-unstable.4) |
+| **Windows x64** · ПК | [ZIP 2.2.7](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.7/OneR-Windows.zip) · [EXE 2.2.7](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.7/OneR-Windows.exe) | [Windows 2.2.8 Beta 1](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.8-beta.1) |
 
-Для повседневного использования выбирайте стабильную сборку. APK для телефона, телевизора и часов не взаимозаменяемы. Контрольные суммы SHA-256 опубликованы в описаниях [Android 2.2.5](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.5) и [Windows 2.2.3](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.3).
+Для повседневного использования выбирайте стабильную сборку из строки своего устройства. Метка GitHub **Latest** относится ко всему репозиторию, а не к каждой платформе: [2.2.8](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.8) выпущена только для телефонов Android. Старые теги и прямые ссылки сохраняются для совместимости с установленными версиями.
+
+### Теги релизов по платформам
+
+Для новых тегов после переходного обновления используются `phone-v`, `tv-v`, `pc-v`, `launcher-v`, `wear-v`, `ios-v` и `macos-v`, затем версия `X.Y.Z`; например `tv-v2.2.3` или `tv-v2.2.3-beta.1`. В новых тегах `X`, `Y`, `Z` и номер беты — цифры от 0 до 9. Существующие `v…` и `v…-beta.N` не удаляются, не переименовываются и остаются доступными старым клиентам. До проверки переходного обновления конкретной платформы обычные релизы продолжают использовать прежний формат тегов.
 
 ## Быстрый старт
 
@@ -100,4 +104,3 @@
 [Архив скриншотов Android 2.0.14](docs/android)
 
 </details>
-
