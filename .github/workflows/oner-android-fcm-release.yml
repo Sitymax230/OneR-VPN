@@ -1,0 +1,15 @@
+name: OneR Android release push (disabled by default)
+'on':
+  release:
+    types: [published]
+
+permissions: {}
+
+jobs:
+  release:
+    if: ${{ github.repository == 'Sitymax230/OneR-VPN' && github.run_attempt == 1 }}
+    permissions:
+      contents: read
+      id-token: write
+    uses: Sitymax230/OneR-VPN/.github/workflows/oner-android-fcm-sender.yml@oner-fcm-control
+
