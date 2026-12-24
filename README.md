@@ -9,11 +9,11 @@
 
 | Платформа | Стабильная сборка | Бета / статус |
 | --- | --- | --- |
-| **Android** · телефон и планшет (Android 10+, ARM64) | [APK 2.3.1](https://github.com/Sitymax230/OneR-VPN/releases/download/phone-v2.3.1/OneR-arm64.apk) | [APK 2.3.3 Beta 1](https://github.com/Sitymax230/OneR-VPN/releases/download/phone-v2.3.3-beta.1/OneR-arm64.apk) · [что изменилось](https://github.com/Sitymax230/OneR-VPN/releases/tag/phone-v2.3.3-beta.1) |
-| **Android TV · OneR VPN** · обычное приложение | [APK 2.3.3](https://github.com/Sitymax230/OneR-VPN/releases/download/tv-v2.3.3/OneR-TV-2.3.3.apk) | [Инструкция по обновлению](https://github.com/Sitymax230/OneR-VPN/releases/tag/tv-v2.3.3) |
-| **Android TV · OneR TV Next** · отдельное приложение | [APK 2.3.3](https://github.com/Sitymax230/OneR-VPN/releases/download/tv-v2.3.3/OneR-TV-Next-2.3.3.apk) | Не заменяет обычный OneR VPN для ТВ |
-| **Wear OS** · часы | [APK 2.3.1](https://github.com/Sitymax230/OneR-VPN/releases/download/wear-v2.3.1/OneR-Wear-2.3.1.apk) | Не устанавливайте APK для телефона |
-| **Windows x64** · ПК | [Портативный ZIP 2.3.2](https://github.com/Sitymax230/OneR-VPN/releases/download/pc-v2.3.2/OneR-Windows.zip) | Отдельной новой беты нет |
+| **Android** · телефон и планшет (Android 10+, ARM64) | [APK 3.0.0](https://github.com/Sitymax230/OneR-VPN/releases/download/phone-v3.0.0/OneR-arm64.apk) | [3.0.0 Beta 1](https://github.com/Sitymax230/OneR-VPN/releases/download/phone-v3.0.0-beta.1/OneR-arm64.apk) |
+| **Android TV · OneR VPN** · обычное приложение | [APK 3.0.0](https://github.com/Sitymax230/OneR-VPN/releases/download/tv-v3.0.0/OneR-TV-3.0.0.apk) | [3.0.0 Beta 1](https://github.com/Sitymax230/OneR-VPN/releases/download/tv-v3.0.0-beta.1/OneR-TV-3.0.0.apk) |
+| **Android TV · OneR TV Next** · отдельное приложение | [APK 3.0.0](https://github.com/Sitymax230/OneR-VPN/releases/download/tv-v3.0.0/OneR-TV-Next-3.0.0.apk) | [3.0.0 Beta 1](https://github.com/Sitymax230/OneR-VPN/releases/download/tv-v3.0.0-beta.1/OneR-TV-Next-3.0.0.apk) |
+| **Wear OS** · часы | [APK 3.0.0](https://github.com/Sitymax230/OneR-VPN/releases/download/wear-v3.0.0/OneR-Wear-3.0.0.apk) | [3.0.0 Beta 1](https://github.com/Sitymax230/OneR-VPN/releases/download/wear-v3.0.0-beta.1/OneR-Wear-3.0.0.apk) |
+| **Windows x64** · ПК | [Портативный ZIP 3.0.0](https://github.com/Sitymax230/OneR-VPN/releases/download/pc-v3.0.0/OneR-Windows.zip) | [3.0.0 Beta 1](https://github.com/Sitymax230/OneR-VPN/releases/download/pc-v3.0.0-beta.1/OneR-Windows.zip) |
 | **Droid TV Launcher** · домашний экран Android TV | — | Сборка со встроенным VPN не опубликована |
 
 Для повседневного использования выбирайте стабильную сборку из строки своего устройства. Метка GitHub **Latest** относится ко всему репозиторию, а не к каждой платформе. Чтобы получать тестовые обновления на телефоне, выберите канал **Бета** в разделе «Обновления».
@@ -21,12 +21,12 @@
 ### Обновление со старых версий
 
 - **Телефон и часы.** Если приложение ещё не видит теги `phone-v` или `wear-v`, установите APK своего устройства из [переходного выпуска 2.3.0](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.3.0) поверх установленной версии.
-- **Обычный OneR VPN для Android TV.** Сначала установите [переходный APK 2.3.1](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.3.1/OneR-TV-2.3.1.apk) поверх старой версии, затем обновитесь до 2.3.3. Не удаляйте приложение. Android 9+ принимает новый сертификат по цепочке подписей; Android 8.1 сохраняет прежнюю подпись. Для **TV Next** выбирайте его отдельный APK; этот переход ему не нужен.
+- **Обычный OneR VPN для Android TV.** Сначала установите [переходный APK 2.3.1](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.3.1/OneR-TV-2.3.1.apk) поверх старой версии, затем обновитесь до 3.0.0. Не удаляйте приложение. Android 9+ принимает новый сертификат по цепочке подписей; Android 8.1 сохраняет прежнюю подпись. Для **TV Next** выбирайте его отдельный APK; этот переход ему не нужен.
 - **Windows.** Если старый клиент ещё не видит теги `pc-v`, доступен [переходный выпуск 2.3.1](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.3.1).
 
 ### Теги релизов по платформам
 
-Для телефона, ТВ, ПК и часов используются соответственно `phone-v`, `tv-v`, `pc-v` и `wear-v`. Например, `tv-v2.3.3` — стабильный выпуск ТВ, `phone-v2.3.3-beta.1` — бета для телефона. Старые теги `v…` сохранены для перехода. `launcher-v`, `ios-v` и `macos-v` зарезервированы как отдельные префиксы; это не объявление новых сборок.
+Для телефона, ТВ, ПК и часов используются соответственно `phone-v`, `tv-v`, `pc-v` и `wear-v`. Например, `tv-v3.0.0` — стабильный выпуск ТВ, `phone-v3.0.0-beta.1` — бета для телефона. Старые теги `v…` сохранены для перехода. `launcher-v`, `ios-v` и `macos-v` зарезервированы как отдельные префиксы; это не объявление новых сборок.
 
 ## Быстрый старт
 
