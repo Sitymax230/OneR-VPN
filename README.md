@@ -14,7 +14,7 @@
 | **Android TV · OneR TV Next** · отдельное приложение | [APK 3.0.0](https://github.com/Sitymax230/OneR-VPN/releases/download/tv-v3.0.0/OneR-TV-Next-3.0.0.apk) | [3.0.1 Beta 2](https://github.com/Sitymax230/OneR-VPN/releases/download/tv-v3.0.1-beta.2/OneR-TV-Next-3.0.1.apk) |
 | **Wear OS** · часы | [APK 3.0.0](https://github.com/Sitymax230/OneR-VPN/releases/download/wear-v3.0.0/OneR-Wear-3.0.0.apk) | [3.0.1 Beta 2](https://github.com/Sitymax230/OneR-VPN/releases/download/wear-v3.0.1-beta.2/OneR-Wear-3.0.1.apk) |
 | **Windows x64** · ПК | [Установщик EXE 3.0.2](https://github.com/Sitymax230/OneR-VPN/releases/download/pc-v3.0.2/OneR-Windows.exe) · [Портативный ZIP](https://github.com/Sitymax230/OneR-VPN/releases/download/pc-v3.0.2/OneR-Windows.zip) | [3.0.1 Beta 2](https://github.com/Sitymax230/OneR-VPN/releases/download/pc-v3.0.1-beta.2/OneR-Windows.zip) |
-| **Droid TV Launcher** · домашний экран Android TV | — | Сборка со встроенным VPN не опубликована |
+| **Droid TV Launcher** · домашний экран Android TV | — | [APK 3.0.1 Beta 4](https://github.com/Sitymax230/OneR-VPN/releases/download/launcher-v3.0.1-beta.4/Droid-TV-Launcher-3.0.1.apk) · отдельная установка |
 
 Для повседневного использования выбирайте стабильную сборку из строки своего устройства. Метка GitHub **Latest** относится ко всему репозиторию, а не к каждой платформе. В разделе «Обновления» выберите **Стабильный** для обычных выпусков или **Бета** для тестовых. Если вы перешли с беты на стабильный канал, проверьте обновления вручную.
 
