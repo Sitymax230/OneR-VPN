@@ -7,24 +7,30 @@
 
 ## Скачать
 
-| Платформа | Стабильная сборка | Тестовая сборка / статус |
+| Платформа | Стабильная сборка | Бета / статус |
 | --- | --- | --- |
-| **Android** · телефон и планшет (Android 10+, ARM64) | [APK 2.2.8](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.8/OneR-arm64.apk) | [APK 2.2.8 Beta 1](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.8-beta.1/OneR-arm64.apk) |
-| **Android TV · OneR TV Next** · отдельная новая установка | [APK 2.3.0](https://github.com/Sitymax230/OneR-VPN/releases/download/tv-v2.3.0/OneR-TV-Next-2.3.0.apk) | [О выпуске и переходе](https://github.com/Sitymax230/OneR-VPN/releases/tag/tv-v2.3.0) |
-| **Android TV** · прежний OneR VPN | [TV APK 2.2.0](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.0/OneR-TV-2.2.0.apk) | [OneR VPN TV 2.2.1 Beta 4](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.1-beta.4) |
-| **Droid TV Launcher** · домашний экран Android TV со встроенным OneR VPN | — | Сборка со встроенным VPN пока не опубликована |
-| **Wear OS** · часы | [Wear APK 2.2.0](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.0/OneR-Wear-2.2.0.apk) | Отдельной новой беты нет |
-| **Windows x64** · ПК | [ZIP 2.2.7](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.7/OneR-Windows.zip) · [EXE 2.2.7](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.2.7/OneR-Windows.exe) | [Windows 2.2.8 Beta 1](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.8-beta.1) |
+| **Android** · телефон и планшет (Android 10+, ARM64) | [APK 2.3.1](https://github.com/Sitymax230/OneR-VPN/releases/download/phone-v2.3.1/OneR-arm64.apk) | [APK 2.3.3 Beta 1](https://github.com/Sitymax230/OneR-VPN/releases/download/phone-v2.3.3-beta.1/OneR-arm64.apk) · [что изменилось](https://github.com/Sitymax230/OneR-VPN/releases/tag/phone-v2.3.3-beta.1) |
+| **Android TV · OneR VPN** · обычное приложение | [APK 2.3.3](https://github.com/Sitymax230/OneR-VPN/releases/download/tv-v2.3.3/OneR-TV-2.3.3.apk) | [Инструкция по обновлению](https://github.com/Sitymax230/OneR-VPN/releases/tag/tv-v2.3.3) |
+| **Android TV · OneR TV Next** · отдельное приложение | [APK 2.3.3](https://github.com/Sitymax230/OneR-VPN/releases/download/tv-v2.3.3/OneR-TV-Next-2.3.3.apk) | Не заменяет обычный OneR VPN для ТВ |
+| **Wear OS** · часы | [APK 2.3.1](https://github.com/Sitymax230/OneR-VPN/releases/download/wear-v2.3.1/OneR-Wear-2.3.1.apk) | Не устанавливайте APK для телефона |
+| **Windows x64** · ПК | [Портативный ZIP 2.3.2](https://github.com/Sitymax230/OneR-VPN/releases/download/pc-v2.3.2/OneR-Windows.zip) | Отдельной новой беты нет |
+| **Droid TV Launcher** · домашний экран Android TV | — | Сборка со встроенным VPN не опубликована |
 
-Для повседневного использования выбирайте стабильную сборку из строки своего устройства. Метка GitHub **Latest** относится ко всему репозиторию, а не к каждой платформе: [2.2.8](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.2.8) выпущена только для телефонов Android. Старые теги и прямые ссылки сохраняются для совместимости с установленными версиями.
+Для повседневного использования выбирайте стабильную сборку из строки своего устройства. Метка GitHub **Latest** относится ко всему репозиторию, а не к каждой платформе. Чтобы получать тестовые обновления на телефоне, выберите канал **Бета** в разделе «Обновления».
+
+### Обновление со старых версий
+
+- **Телефон и часы.** Если приложение ещё не видит теги `phone-v` или `wear-v`, установите APK своего устройства из [переходного выпуска 2.3.0](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.3.0) поверх установленной версии.
+- **Обычный OneR VPN для Android TV.** Сначала установите [переходный APK 2.3.1](https://github.com/Sitymax230/OneR-VPN/releases/download/v2.3.1/OneR-TV-2.3.1.apk) поверх старой версии, затем обновитесь до 2.3.3. Не удаляйте приложение. Android 9+ принимает новый сертификат по цепочке подписей; Android 8.1 сохраняет прежнюю подпись. Для **TV Next** выбирайте его отдельный APK; этот переход ему не нужен.
+- **Windows.** Если старый клиент ещё не видит теги `pc-v`, доступен [переходный выпуск 2.3.1](https://github.com/Sitymax230/OneR-VPN/releases/tag/v2.3.1).
 
 ### Теги релизов по платформам
 
-Для новых тегов после переходного обновления используются `phone-v`, `tv-v`, `pc-v`, `launcher-v`, `wear-v`, `ios-v` и `macos-v`, затем версия `X.Y.Z`; например `tv-v2.2.3` или `tv-v2.2.3-beta.1`. В новых тегах `X`, `Y`, `Z` и номер беты — цифры от 0 до 9. Существующие `v…` и `v…-beta.N` не удаляются, не переименовываются и остаются доступными старым клиентам. До проверки переходного обновления конкретной платформы обычные релизы продолжают использовать прежний формат тегов.
+Для телефона, ТВ, ПК и часов используются соответственно `phone-v`, `tv-v`, `pc-v` и `wear-v`. Например, `tv-v2.3.3` — стабильный выпуск ТВ, `phone-v2.3.3-beta.1` — бета для телефона. Старые теги `v…` сохранены для перехода. `launcher-v`, `ios-v` и `macos-v` зарезервированы как отдельные префиксы; это не объявление новых сборок.
 
 ## Быстрый старт
 
-1. Скачайте сборку для своего устройства. На Windows запустите EXE-установщик или распакуйте **весь** ZIP и откройте `OneR.exe`. Для запуска нужен Microsoft Edge WebView2 Runtime; EXE не подписан Authenticode.
+1. Скачайте сборку для своего устройства. На Windows распакуйте **весь** ZIP и откройте `OneR.exe` из распакованной папки. Нужен Microsoft Edge WebView2 Runtime. `OneR.exe` не подписан Authenticode.
 2. Войдите в OneR с действующей подпиской. На Windows можно использовать ссылку подписки, код Telegram или QR-код. Подписка и помощь со входом: [бот OneR VPN](https://t.me/OneRVPN_bot).
 3. Подключитесь кнопкой на главном экране. В режиме «Авто» приложение выбирает сервер; при желании его можно выбрать вручную.
 
