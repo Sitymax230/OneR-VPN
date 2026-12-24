@@ -1,6 +1,6 @@
 <div align="center">
   <h1>OneR VPN</h1>
-  <a href="#интерфейс"><img src="docs/showcase/card-cover.webp" width="100%" alt="OneR VPN на Android, Windows, Android TV и Wear OS: снимки и дизайн-концепты"></a>
+  <a href="#интерфейс"><img src="docs/showcase/orbi-windows-301-03-home.webp" width="100%" alt="Орби показывает OneR VPN для Windows"></a>
   <p>Клиент OneR VPN для телефона, ПК, телевизора и часов.</p>
   <p><a href="#скачать">Скачать</a> · <a href="#быстрый-старт">Быстрый старт</a> · <a href="#интерфейс">Интерфейс</a> · <a href="https://github.com/Sitymax230/OneR-VPN/releases">Все релизы</a></p>
 </div>
@@ -9,14 +9,14 @@
 
 | Платформа | Стабильная сборка | Бета / статус |
 | --- | --- | --- |
-| **Android** · телефон и планшет (Android 10+, ARM64) | [APK 3.0.0](https://github.com/Sitymax230/OneR-VPN/releases/download/phone-v3.0.0/OneR-arm64.apk) | [3.0.0 Beta 1](https://github.com/Sitymax230/OneR-VPN/releases/download/phone-v3.0.0-beta.1/OneR-arm64.apk) |
-| **Android TV · OneR VPN** · обычное приложение | [APK 3.0.0](https://github.com/Sitymax230/OneR-VPN/releases/download/tv-v3.0.0/OneR-TV-3.0.0.apk) | [3.0.0 Beta 1](https://github.com/Sitymax230/OneR-VPN/releases/download/tv-v3.0.0-beta.1/OneR-TV-3.0.0.apk) |
-| **Android TV · OneR TV Next** · отдельное приложение | [APK 3.0.0](https://github.com/Sitymax230/OneR-VPN/releases/download/tv-v3.0.0/OneR-TV-Next-3.0.0.apk) | [3.0.0 Beta 1](https://github.com/Sitymax230/OneR-VPN/releases/download/tv-v3.0.0-beta.1/OneR-TV-Next-3.0.0.apk) |
-| **Wear OS** · часы | [APK 3.0.0](https://github.com/Sitymax230/OneR-VPN/releases/download/wear-v3.0.0/OneR-Wear-3.0.0.apk) | [3.0.0 Beta 1](https://github.com/Sitymax230/OneR-VPN/releases/download/wear-v3.0.0-beta.1/OneR-Wear-3.0.0.apk) |
-| **Windows x64** · ПК | [Портативный ZIP 3.0.0](https://github.com/Sitymax230/OneR-VPN/releases/download/pc-v3.0.0/OneR-Windows.zip) | [3.0.0 Beta 1](https://github.com/Sitymax230/OneR-VPN/releases/download/pc-v3.0.0-beta.1/OneR-Windows.zip) |
+| **Android** · телефон и планшет (Android 10+, ARM64) | [APK 3.0.1](https://github.com/Sitymax230/OneR-VPN/releases/download/phone-v3.0.1/OneR-arm64.apk) | [3.0.1 Beta 2](https://github.com/Sitymax230/OneR-VPN/releases/download/phone-v3.0.1-beta.2/OneR-arm64.apk) |
+| **Android TV · OneR VPN** · обычное приложение | [APK 3.0.0](https://github.com/Sitymax230/OneR-VPN/releases/download/tv-v3.0.0/OneR-TV-3.0.0.apk) | [3.0.1 Beta 2](https://github.com/Sitymax230/OneR-VPN/releases/download/tv-v3.0.1-beta.2/OneR-TV-3.0.1.apk) |
+| **Android TV · OneR TV Next** · отдельное приложение | [APK 3.0.0](https://github.com/Sitymax230/OneR-VPN/releases/download/tv-v3.0.0/OneR-TV-Next-3.0.0.apk) | [3.0.1 Beta 2](https://github.com/Sitymax230/OneR-VPN/releases/download/tv-v3.0.1-beta.2/OneR-TV-Next-3.0.1.apk) |
+| **Wear OS** · часы | [APK 3.0.0](https://github.com/Sitymax230/OneR-VPN/releases/download/wear-v3.0.0/OneR-Wear-3.0.0.apk) | [3.0.1 Beta 2](https://github.com/Sitymax230/OneR-VPN/releases/download/wear-v3.0.1-beta.2/OneR-Wear-3.0.1.apk) |
+| **Windows x64** · ПК | [Портативный ZIP 3.0.1](https://github.com/Sitymax230/OneR-VPN/releases/download/pc-v3.0.1/OneR-Windows.zip) | [3.0.1 Beta 2](https://github.com/Sitymax230/OneR-VPN/releases/download/pc-v3.0.1-beta.2/OneR-Windows.zip) |
 | **Droid TV Launcher** · домашний экран Android TV | — | Сборка со встроенным VPN не опубликована |
 
-Для повседневного использования выбирайте стабильную сборку из строки своего устройства. Метка GitHub **Latest** относится ко всему репозиторию, а не к каждой платформе. Чтобы получать тестовые обновления на телефоне, выберите канал **Бета** в разделе «Обновления».
+Для повседневного использования выбирайте стабильную сборку из строки своего устройства. Метка GitHub **Latest** относится ко всему репозиторию, а не к каждой платформе. В разделе «Обновления» выберите **Стабильный** для обычных выпусков или **Бета** для тестовых. Если вы перешли с беты на стабильный канал, проверьте обновления вручную.
 
 ### Обновление со старых версий
 
@@ -38,7 +38,86 @@
 
 ## Интерфейс
 
-Нажмите на карточку, чтобы открыть исходное изображение. На снимках Android и Windows используются демонстрационные данные.
+Орби показывает, что можно сделать на каждом экране. Нажмите на карточку, чтобы открыть её в полном размере.
+
+### Android · 3.0.1
+
+Интерфейс из релизного APK, снятый в предпросмотре с тестовыми данными, не на физическом телефоне.
+
+<p align="center">
+  <a href="docs/showcase/orbi-android-301-06-connecting.webp"><img src="docs/showcase/orbi-android-301-06-connecting.webp" width="185" alt="Время без догадок"></a>
+  <a href="docs/showcase/orbi-android-301-02-servers.webp"><img src="docs/showcase/orbi-android-301-02-servers.webp" width="185" alt="Найди свой сервер"></a>
+  <a href="docs/showcase/orbi-android-301-04-updates.webp"><img src="docs/showcase/orbi-android-301-04-updates.webp" width="185" alt="Обновляйся как удобно"></a>
+</p>
+
+<details>
+<summary>Остальные экраны и исходные кадры</summary>
+
+<p align="center">
+  <a href="docs/showcase/orbi-android-301-01-home.webp"><img src="docs/showcase/orbi-android-301-01-home.webp" width="185" alt="VPN под рукой"></a>
+  <a href="docs/showcase/orbi-android-301-03-settings.webp"><img src="docs/showcase/orbi-android-301-03-settings.webp" width="185" alt="Твой VPN, твои правила"></a>
+  <a href="docs/showcase/orbi-android-301-05-sign-in.webp"><img src="docs/showcase/orbi-android-301-05-sign-in.webp" width="185" alt="Войди своим способом"></a>
+</p>
+
+Без обложек: [VPN под рукой](docs/showcase/android-301-01-home.webp) · [Время без догадок](docs/showcase/android-301-06-connecting.webp) · [Найди свой сервер](docs/showcase/android-301-02-servers.webp) · [Твой VPN, твои правила](docs/showcase/android-301-03-settings.webp) · [Обновляйся как удобно](docs/showcase/android-301-04-updates.webp) · [Войди своим способом](docs/showcase/android-301-05-sign-in.webp).
+
+</details>
+
+### Windows · 3.0.1
+
+Кадры из работающего приложения в WebView2, без личного аккаунта и подписки.
+
+<p align="center">
+  <a href="docs/showcase/orbi-windows-301-03-home.webp"><img src="docs/showcase/orbi-windows-301-03-home.webp" width="250" alt="VPN на большом экране"></a>
+  <a href="docs/showcase/orbi-windows-301-05-settings.webp"><img src="docs/showcase/orbi-windows-301-05-settings.webp" width="250" alt="Настройки без лабиринта"></a>
+  <a href="docs/showcase/orbi-windows-301-06-updates.webp"><img src="docs/showcase/orbi-windows-301-06-updates.webp" width="250" alt="Два канала обновлений"></a>
+</p>
+
+<details>
+<summary>Остальные экраны и исходные кадры</summary>
+
+<p align="center">
+  <a href="docs/showcase/orbi-windows-301-04-servers.webp"><img src="docs/showcase/orbi-windows-301-04-servers.webp" width="250" alt="Серверы под контролем"></a>
+  <a href="docs/showcase/orbi-windows-301-02-sign-in.webp"><img src="docs/showcase/orbi-windows-301-02-sign-in.webp" width="250" alt="Три способа входа"></a>
+</p>
+
+Без обложек: [VPN на большом экране](docs/showcase/windows-301-03-home.webp) · [Серверы под контролем](docs/showcase/windows-301-04-servers.webp) · [Настройки без лабиринта](docs/showcase/windows-301-05-settings.webp) · [Два канала обновлений](docs/showcase/windows-301-06-updates.webp) · [Три способа входа](docs/showcase/windows-301-02-sign-in.webp) · [Первый запуск](docs/showcase/windows-301-01-welcome.webp).
+
+</details>
+
+### Droid TV Launcher · 2.2.43
+
+Архивные кадры с MiTV. Это физические снимки тестовой сборки, не публичный релиз и не отдельное приложение OneR VPN для ТВ.
+
+<p align="center">
+  <a href="docs/showcase/orbi-launcher-2243-01-home.webp"><img src="docs/showcase/orbi-launcher-2243-01-home.webp" width="250" alt="Твой ТВ, твой экран"></a>
+  <a href="docs/showcase/orbi-launcher-2243-02-apps.webp"><img src="docs/showcase/orbi-launcher-2243-02-apps.webp" width="250" alt="Приложения в одном месте"></a>
+  <a href="docs/showcase/orbi-launcher-2243-04-vpn.webp"><img src="docs/showcase/orbi-launcher-2243-04-vpn.webp" width="250" alt="VPN прямо в лаунчере"></a>
+</p>
+
+<details>
+<summary>Остальные экраны и исходные кадры</summary>
+
+<p align="center">
+  <a href="docs/showcase/orbi-launcher-2243-03-sources.webp"><img src="docs/showcase/orbi-launcher-2243-03-sources.webp" width="250" alt="Переключайся между входами"></a>
+  <a href="docs/showcase/orbi-launcher-2243-05-settings.webp"><img src="docs/showcase/orbi-launcher-2243-05-settings.webp" width="250" alt="Настрой под себя"></a>
+</p>
+
+Без обложек: [Твой ТВ, твой экран](docs/showcase/launcher-2243-01-home.webp) · [Приложения в одном месте](docs/showcase/launcher-2243-02-apps.webp) · [Переключайся между входами](docs/showcase/launcher-2243-03-sources.webp) · [VPN прямо в лаунчере](docs/showcase/launcher-2243-04-vpn.webp) · [Настрой под себя](docs/showcase/launcher-2243-05-settings.webp).
+
+</details>
+
+### OneR TV, TV Next и Wear OS · концепты
+
+Ниже дизайн-концепты, а не кадры текущих приложений. Подтверждённых снимков отдельных приложений OneR TV, TV Next и Wear OS в этой галерее пока нет.
+
+<p align="center">
+  <a href="docs/showcase/android-tv-concept.webp"><img src="docs/showcase/card-android-tv-concept.webp" width="370" alt="Android TV: дизайн-концепт, не скриншот"></a>
+  <a href="docs/showcase/wear-os-concept.webp"><img src="docs/showcase/card-wear-os-concept.webp" width="370" alt="Wear OS: дизайн-концепт, не скриншот"></a>
+</p>
+
+<details>
+<summary>Архив прежних интерфейсов и тем</summary>
 
 ### Android · версия 2.2.5
 
@@ -79,14 +158,7 @@
   <a href="docs/showcase/windows-home.webp"><img src="docs/showcase/card-windows-home.webp" width="780" alt="Windows Beta 4: подключение и быстрые настройки"></a>
 </p>
 
-### Android TV и Wear OS
-
-Здесь показаны **дизайн-концепты**, а не снимки текущих сборок. OneR VPN для Android TV — отдельное приложение, доступное к скачиванию. Droid TV Launcher заменяет домашний экран и будет отдельной сборкой. Возможность VPN на часах зависит от модели и прошивки; мобильное приложение не передаёт свой VPN-туннель на часы.
-
-<p align="center">
-  <a href="docs/showcase/android-tv-concept.webp"><img src="docs/showcase/card-android-tv-concept.webp" width="390" alt="Android TV: дизайн-концепт интерфейса"></a>
-  <a href="docs/showcase/wear-os-concept.webp"><img src="docs/showcase/card-wear-os-concept.webp" width="390" alt="Wear OS: дизайн-концепт интерфейса"></a>
-</p>
+</details>
 
 ## Обратная связь
 
